@@ -1,5 +1,10 @@
 # Speedreader
 
+> **Stillgelegt (2026-11-30).** Schnell lesen ist in Fundus
+> (`../second-brain`, ab 1.17) aufgegangen, das Augen-Gym im
+> Sehkraft-Trainer (`../sehkraft-trainer`, ab 1.4). Dieses Repo ist nur
+> noch Archiv; nichts mehr hier entwickeln.
+
 Offline-Android-App zum Wort-für-Wort-Lesen eigener Texte (RSVP). Reine
 Web-App in einer Datei, die per [apk-builder](../apk-builder) zur APK wird.
 Funktionen, Zeitregeln, EPUB-Umfang und Datenmodell stehen in
